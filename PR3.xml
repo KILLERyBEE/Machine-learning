@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+    <student>
+        <rollno>1</rollno>
+        <name>Amit</name>
+        <branch>CSE</branch>
+        <marks>85</marks>
+    </student>
+    <student>
+        <rollno>2</rollno>
+        <name>Neha</name>
+        <branch>IT</branch>
+        <marks>90</marks>
+    </student>
+    <student>
+        <rollno>3</rollno>
+        <name>Rahul</name>
+        <branch>ECE</branch>
+        <marks>78</marks>
+    </student>
+</students>
